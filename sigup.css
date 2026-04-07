@@ -1,0 +1,74 @@
+/* Page setup */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+}
+
+/* Center container */
+#deva {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Form box */
+#signupForm {
+  background: white;
+  padding: 30px 40px;
+  width: 320px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* Each field spacing */
+.field {
+  margin-bottom: 15px;
+}
+
+/* Labels */
+label {
+  font-weight: bold;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 10px;
+  background: blue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Button hover */
+button:hover {
+  background: darkblue;
+}
+
+/* Error messages */
+.error {
+  color: red;
+  font-size: 12px;
+  margin: 5px 0 0;
+}
+
+
+/* Heading */
+h1 {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 40px;
+font-style: italic;
+}

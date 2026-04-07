@@ -1,0 +1,105 @@
+/* Page style */
+body {
+  margin: 0;
+  font-family: Arial;
+  background-color: #f0eff5e0;
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 40px;
+font-style: italic;
+}
+
+/* Center form container */
+#dev {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 70vh;
+}
+
+/* Outer form box */
+#login {
+  background: rgb(248, 247, 247);
+  padding: 30px;
+  border-radius: 10px;
+  width: 350px;
+  box-shadow: 0 0 10px rgba(43, 30, 30, 0.1);
+}
+
+/* INNER FORM CENTERING */
+#form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;   /* centers content inside */
+  width: 100%;
+}
+
+/* Labels */
+.all {
+  align-self: flex-start; /* keep labels left */
+  font-weight: bold;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 5px 0 15px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Button */
+#button {
+  width: 100%;
+  padding: 10px;
+  background: blue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Error text */
+.raj {
+  color: red;
+  font-size: 12px;
+  align-self: flex-start;
+}
+
+
+
+/* Move to right side */
+#kk {
+  display: flex;
+  justify-content: flex-end;
+  margin: 20px;
+}
+
+/* Style the button */
+#kk button {
+  padding: 12px 25px;       /* size */
+  font-size: 16px;
+  background-color: blue;   /* blue color */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Hover effect */
+#kk button:hover {
+  background-color: darkblue;
+}
+
+
+#valid {
+  text-align: center;
+  font-size: 18px;
+  margin-top: 10px;
+}
